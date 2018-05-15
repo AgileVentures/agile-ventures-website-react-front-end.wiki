@@ -26,8 +26,24 @@ I access the website
 
 --- 
 
-As a Premimum Member
+**As a** Premimum Member
 
 I access the website
 
 **So that** I can see the mob calendar
+
+---
+
+**As a** Mentor(Premium Member|Member|Non Registered)
+
+I access the website
+
+**So that** I can see who are the members of AgileVentures
+
+---
+
+**As a** none Member of AgileVentures
+
+I access the website
+
+**So that** I can register to become a member
